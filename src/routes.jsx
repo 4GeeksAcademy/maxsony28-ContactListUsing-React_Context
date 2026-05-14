@@ -1,3 +1,4 @@
+import React from "react";
 import { createBrowserRouter } from "react-router-dom";
 import { Layout } from "./pages/Layout";
 import { ContactList } from "./pages/ContactList";
@@ -7,7 +8,7 @@ import { EditContact } from "./pages/EditContact";
 export const router = createBrowserRouter([
     {
         path: "/",
-        element: <Layout />, 
+        element: <Layout />,
         children: [
             {
                 path: "/",
