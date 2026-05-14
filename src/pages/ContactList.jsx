@@ -21,7 +21,7 @@ export const ContactList = () => {
 			<div className="row">
 				<div className="col-12 col-md-10 col-lg-8 mx-auto">
 					<div className="d-flex justify-content-end mb-3">
-						<Link to="/add-contact" className="btn btn-success fw-bold">Add new contact</Link>
+						<Link to="/add-contact" className="btn btn-primary fw-bold">Add new contact</Link>
 					</div>
 					<ul className="list-group shadow-sm">
 						{state.contacts && state.contacts.length > 0 ? (

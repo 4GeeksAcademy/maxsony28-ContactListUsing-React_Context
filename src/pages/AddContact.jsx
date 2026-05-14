@@ -12,11 +12,11 @@ export const AddContact = () => {
 
 	const handleSubmit = async (e) => {
 		e.preventDefault();
-		setIsSaving(true); 
+		setIsSaving(true);
 		const success = await actions.addContact(contact);
-		setIsSaving(false); 
+		setIsSaving(false);
 		if (success) {
-			navigate("/"); 
+			navigate("/");
 		} else {
 			alert("Error al guardar el contacto.");
 		}

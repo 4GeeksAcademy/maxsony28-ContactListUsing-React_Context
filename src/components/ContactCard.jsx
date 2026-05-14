@@ -44,17 +44,17 @@ export const ContactCard = ({ contact }) => {
 						<div className="modal-content">
 							<div className="modal-header bg-danger text-white">
 								<h5 className="modal-title fw-bold">
-									<i className="fas fa-exclamation-triangle me-2"></i> Confirmar Eliminación
+									<i className="fas fa-exclamation-triangle me-2"></i> Confirm Delete
 								</h5>
 								<button type="button" className="btn-close btn-close-white" onClick={() => setShowModal(false)}></button>
 							</div>
 							<div className="modal-body text-center py-4">
-								<p className="mb-0 fs-5">¿Estás seguro de borrar a <br /><strong className="fs-4">{contact.name}</strong>?</p>
-								<p className="text-muted mt-2 mb-0">Esta acción no se puede deshacer.</p>
+								<p className="mb-0 fs-5">Are you sure to delete <br/><strong className="fs-4">{contact.name}?</strong></p>
+								<p className="text-muted mt-2 mb-0">This action cannot be undone...</p>
 							</div>
 							<div className="modal-footer justify-content-center bg-light">
-								<button type="button" className="btn btn-secondary fw-bold px-4" onClick={() => setShowModal(false)}>Cancelar</button>
-								<button type="button" className="btn btn-danger fw-bold px-4" onClick={confirmDelete}>Sí, eliminar</button>
+								<button type="button" className="btn btn-secondary fw-bold px-4" onClick={() => setShowModal(false)}>Cancel</button>
+								<button type="button" className="btn btn-danger fw-bold px-4" onClick={confirmDelete}>Delete</button>
 							</div>
 						</div>
 					</div>

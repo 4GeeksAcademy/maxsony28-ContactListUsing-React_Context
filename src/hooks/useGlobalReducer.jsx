@@ -11,12 +11,12 @@ export const GlobalProvider = ({ children }) => {
 			dispatch({ type: "SET_LOADING", payload: true });
 			try {
 				let response = await fetch(`https://playground.4geeks.com/contact/agendas/${state.agenda}/contacts`);
-				
+
 				if (response.status === 404) {
 					await fetch(`https://playground.4geeks.com/contact/agendas/${state.agenda}`, { method: "POST" });
 					response = await fetch(`https://playground.4geeks.com/contact/agendas/${state.agenda}/contacts`);
 				}
-				
+
 				if (response.ok) {
 					const data = await response.json();
 					dispatch({ type: "SET_CONTACTS", payload: data.contacts });
@@ -37,7 +37,7 @@ export const GlobalProvider = ({ children }) => {
 				if (response.ok) {
 					const newContact = await response.json();
 					dispatch({ type: "ADD_CONTACT", payload: newContact });
-					return true; 
+					return true;
 				}
 			} catch (error) {
 				return false;
